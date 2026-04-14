@@ -1,0 +1,41 @@
+* {
+margin: 5px;
+box-sizing: border-box;
+}
+#calculator {
+width: 330px;
+background-color: #000000;
+margin: auto;
+
+}
+#display {
+    width: 95%;
+    height: 40px;
+    padding: 20px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 5px;
+    color: #fff;
+}
+button{
+    background: #333333;
+    color: #fff;
+    font-size: 24px;
+    border: none;
+    border-radius: 70%;
+    width: 65px;
+    height: 65px;
+    margin: 5px;
+}
+.operatorbutton{
+    background: #a6a6a6;
+    color: #000000;
+}
+#buttonclear {
+    background: #ff9501;
+}
+#buttonequal{
+    background: #ff9501;
+}
